@@ -67,7 +67,3 @@ GitHub Pages üzerinde sıfır yapılandırma ile doğrudan yayınlanabilen, **t
 ## Demo Giriş Bilgileri
 - **Kullanıcı Adı:** `admin`
 - **Şifre:** `admin123`
-
-## GitHub Pages ile Yayınlama
-1. Dosyaları GitHub repona gönder (`git push`).
-2. **Settings → Pages → Build and deployment** bölümünden **Deploy from a branch** → `main` → `/ (root)` seç ve kaydet.
