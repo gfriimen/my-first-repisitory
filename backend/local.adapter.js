@@ -12,7 +12,7 @@ const PREFIX = 'admincore_db_';
 const SESSION_KEY = 'admincore_session';
 
 const DEMO_USERS = [
-  { username: 'admin', email: 'admin@site.com', password: 'admin123', role: 'Yönetici' }
+  { username: 'admin', email: 'admin@site.com', password: 'admin123', role: 'Yönetici' },
   { username: 'user', email: 'usermail@test.com', password: 'ABCD123456789abcd.', role: 'Halk' },
 ];
 
